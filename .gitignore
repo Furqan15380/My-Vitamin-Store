@@ -1,0 +1,13 @@
+# PHP
+.phpunit.result.cache
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+DS_Store
+
+# Local config
+# db.php # Usually we ignore this, but for this specific request, I'll keep it unless instructed otherwise
